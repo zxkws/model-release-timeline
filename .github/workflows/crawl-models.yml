@@ -1,0 +1,40 @@
+name: Crawl AI Model Releases
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  crawl-and-commit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Crawl live model feeds and review links
+        run: node scripts/crawl-links.mjs 90
+
+      - name: Validate build
+        run: npm run build
+
+      - name: Commit and push if data changed
+        run: |
+          if git diff --quiet data/models.json; then
+            echo "No changes in data/models.json"
+            exit 0
+          fi
+          git config user.name "zxkws"
+          git config user.email "loveyhcui@163.com"
+          git add data/models.json
+          git commit -m "chore(data): auto-crawl AI model releases & review links ($(date -u +%Y-%m-%d))"
+          git push origin main
