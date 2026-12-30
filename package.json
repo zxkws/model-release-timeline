@@ -1,0 +1,9 @@
+{
+  "name": "model-release-timeline",
+  "private": true,
+  "version": "1.1.0",
+  "description": "Live rolling-window AI model release timeline with serverless feed aggregation and verified benchmark links.",
+  "scripts": {
+    "build": "node -e \"const fs=require('fs'); const d=JSON.parse(fs.readFileSync('data/models.json','utf8')); if(!Array.isArray(d.models)) throw new Error('Invalid schema'); if(!fs.existsSync('api/models.js')) throw new Error('Missing api/models.js'); console.log('Validated', d.models.length, 'curated baseline models + live /api/models handler');\""
+  }
+}

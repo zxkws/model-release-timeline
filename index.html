@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Model Release Timeline — Live Rolling Window</title>
+    <meta
+      name="description"
+      content="Live reverse-chronological timeline of AI model releases over a dynamically computed rolling window, with verified benchmark and model-card links."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-top">
+          <span class="eyebrow">LIVE ROLLING TRACKER</span>
+          <div class="top-actions">
+            <button id="refresh-btn" class="action-btn" type="button">
+              <span aria-hidden="true">↻</span>
+              <span>Refresh</span>
+            </button>
+            <button
+              id="theme-toggle"
+              class="action-btn"
+              type="button"
+              aria-label="Toggle color theme"
+            >
+              <span aria-hidden="true">◐</span>
+              <span>Theme</span>
+            </button>
+          </div>
+        </div>
+        <h1>AI Model Release Timeline</h1>
+        <p class="subtitle">
+          Open-weight and proprietary model launches fetched dynamically with papers, benchmarks, and reviews for your
+          rolling window from today, paired with model cards, leaderboards, and evals.
+        </p>
+
+        <section class="stats-bar" aria-label="Release statistics">
+          <div class="stat-card">
+            <span class="stat-label">In Window</span>
+            <strong class="stat-value" id="stat-total">—</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Open Weights</span>
+            <strong class="stat-value accent-open" id="stat-open">—</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Proprietary</span>
+            <strong class="stat-value accent-prop" id="stat-prop">—</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Last Fetched</span>
+            <strong class="stat-value mono" id="stat-updated">—</strong>
+          </div>
+        </section>
+
+        <div class="controls-stack">
+          <div class="controls">
+            <div class="filter-group" role="group" aria-label="Rolling time window">
+              <button class="chip window-chip" data-days="7" type="button">7d</button>
+              <button class="chip window-chip" data-days="14" type="button">14d</button>
+              <button class="chip window-chip active" data-days="30" type="button">30d</button>
+              <button class="chip window-chip" data-days="90" type="button">90d</button>
+            </div>
+            <div class="custom-range">
+              <input id="from-date" type="date" aria-label="Start date" />
+              <span class="range-sep">→</span>
+              <input id="to-date" type="date" aria-label="End date" />
+              <button id="apply-range" class="action-btn small" type="button">Apply</button>
+            </div>
+          </div>
+
+          <div class="controls">
+            <div class="filter-group" role="tablist" aria-label="Filter by release type">
+              <button class="chip type-chip active" data-filter="all" type="button">All</button>
+              <button class="chip type-chip" data-filter="open-weight" type="button">Open Weights</button>
+              <button class="chip type-chip" data-filter="proprietary" type="button">Proprietary</button>
+            </div>
+            <label class="search-wrap" aria-label="Search models">
+              <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.75" />
+                <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+              </svg>
+              <input
+                id="search-input"
+                type="search"
+                placeholder="Search model, provider, license, or params..."
+                autocomplete="off"
+              />
+            </label>
+          </div>
+          <div class="controls">
+            <div class="filter-group" role="group" aria-label="Filter by modality">
+              <button class="chip mod-chip active" data-mod="all" type="button">全部模态</button>
+              <button class="chip mod-chip" data-mod="多模态" type="button">多模态</button>
+              <button class="chip mod-chip" data-mod="文本" type="button">文本</button>
+              <button class="chip mod-chip" data-mod="视觉" type="button">视觉</button>
+              <button class="chip mod-chip" data-mod="语音" type="button">语音</button>
+              <button class="chip mod-chip" data-mod="视频" type="button">视频</button>
+              <button class="chip mod-chip" data-mod="代码" type="button">代码</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="status-strip">
+          <p class="window-note" id="window-note">Computing rolling window…</p>
+          <div class="source-pills" id="source-pills"></div>
+        </div>
+      </header>
+
+      <main>
+        <div id="timeline" class="timeline" aria-live="polite"></div>
+        <div id="empty-state" class="empty-state hidden">
+          No models match your current window, filter, or search query.
+        </div>
+      </main>
+
+      <footer class="footer">
+        <p>
+          Dates are computed dynamically from live feeds (Hugging Face, OpenRouter, models.dev) and enriched with papers, reviews &amp; evals (HF Daily Papers, HN, blogs)
+          merged with verified curated entries that automatically age out as the window rolls forward.
+        </p>
+      </footer>
+    </div>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

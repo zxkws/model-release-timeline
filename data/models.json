@@ -1,0 +1,645 @@
+{
+  "models": [
+    {
+      "id": "tencent-hy4-1-flash",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "name": "Hy4.1 Flash",
+      "provider": "Tencent",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "220B MoE (12B active, incl. 64B Engram)",
+      "summary": "Cost-efficient MoE release featuring Engram parameters for fast inference and low per-token activation.",
+      "evalLinks": [
+        {
+          "title": "Hy4.1-flash Model Card",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash"
+        },
+        {
+          "title": "LLM Release Timeline",
+          "source": "LLM Gateway",
+          "url": "https://llmgateway.io/timeline"
+        }
+      ],
+      "modalities": [
+        "文本"
+      ]
+    },
+    {
+      "id": "inclusionai-ling-3-3-flash",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "name": "Ling 3.3 Flash",
+      "provider": "InclusionAI",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "560B MoE (25B active)",
+      "summary": "Native multimodal mixture-of-experts model supporting text, image, and video inputs with a 1M-token context window.",
+      "evalLinks": [
+        {
+          "title": "Ling-3.3-flash Model Card",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+        },
+        {
+          "title": "Ling 3.3 Flash vs Kimi K3.2 Flash",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/comparisons/ling-3-3-flash-vs-kimi-k3-2-flash"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉",
+        "视频"
+      ]
+    },
+    {
+      "id": "zai-glm-5-4",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "name": "GLM-5.4",
+      "provider": "Z.ai",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "750B Loop Transformer (1M context)",
+      "summary": "Open weights released Dec 23 (blog Nov 23): flagship Loop Transformer looping 28 layers for 2 iterations with hybrid KV cache for generalized coding.",
+      "evalLinks": [
+        {
+          "title": "zai-org/GLM-5.4 Model Card",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/zai-org/GLM-5.4"
+        },
+        {
+          "title": "GLM-5.4: Loop Transformer Technical Blog",
+          "source": "Z.ai Blog",
+          "url": "https://z.ai/blog/glm-5.4"
+        }
+      ],
+      "modalities": [
+        "文本",
+        "代码"
+      ]
+    },
+    {
+      "id": "moonshot-kimi-k3-2-flash",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "name": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "type": "proprietary",
+      "license": "Hosted (weights planned)",
+      "params": "Undisclosed (1M context)",
+      "summary": "Fast, cost-efficient native multimodal model ($0.30/$1.20 per 1M tokens) built for document processing, browser use, and parallel subagents.",
+      "evalLinks": [
+        {
+          "title": "Kimi K3.2 Flash Tech Blog",
+          "source": "Moonshot AI",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        },
+        {
+          "title": "Ling 3.3 Flash vs Kimi K3.2 Flash",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/comparisons/ling-3-3-flash-vs-kimi-k3-2-flash"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉",
+        "视频"
+      ]
+    },
+    {
+      "id": "nvidia-nemotron-labs-dory-2-0-4b",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "name": "Nemotron-Labs Dory 2.0 4B",
+      "provider": "NVIDIA",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "4B (looped hybrid gated delta)",
+      "summary": "Compact looped reasoning model running 1 to 4 passes through a shared 24-layer block for adjustable test-time compute.",
+      "evalLinks": [
+        {
+          "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 Model Card",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+        },
+        {
+          "title": "24 Standout AI Model Releases of December 2026",
+          "source": "Turing Post",
+          "url": "https://www.turingpost.com/p/models-of-december-2026"
+        }
+      ],
+      "modalities": [
+        "文本"
+      ]
+    },
+    {
+      "id": "anthropic-claude-opus-5-6",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "name": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "Undisclosed",
+      "summary": "Flagship model for long-running agentic coding, scientific research, and structured tool use ($4/$20 per 1M tokens); tops AA Intelligence Index v5.1 at Max effort (65).",
+      "evalLinks": [
+        {
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "title": "Claude Opus 5.6 vs Claude Sonnet 5.6",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-6-vs-claude-sonnet-5-6"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉",
+        "代码"
+      ]
+    },
+    {
+      "id": "anthropic-claude-sonnet-5-6",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "Undisclosed",
+      "summary": "Mid-tier workhorse for coding, GUI workflows, and enterprise agents ($2/$10 per 1M tokens) with always-on thinking and adjustable effort.",
+      "evalLinks": [
+        {
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "title": "Claude Opus 5.6 vs Claude Sonnet 5.6",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-6-vs-claude-sonnet-5-6"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉",
+        "代码"
+      ]
+    },
+    {
+      "id": "openai-gpt-ada",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "name": "GPT-Ada",
+      "provider": "OpenAI",
+      "type": "proprietary",
+      "license": "Proprietary (invite-only preview)",
+      "params": "Undisclosed",
+      "summary": "First model released through OpenAI Voyager, targeting chip design, robotics, 3D game creation, and scientific engineering.",
+      "evalLinks": [
+        {
+          "title": "The Next Generation of Game Development",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/next-generation-game-development/"
+        },
+        {
+          "title": "Introducing OpenAI Voyager and GPT-Ada",
+          "source": "OpenAI Community",
+          "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
+        },
+        {
+          "title": "GPT-6.3 Astra vs GPT-Ada Benchmarks",
+          "source": "AI Release Tracker",
+          "url": "https://aireleasetracker.com/compare/openai/gpt-6.3-astra/openai/gpt-ada"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉",
+        "代码"
+      ]
+    },
+    {
+      "id": "google-gemini-helium",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "name": "Gemini Helium",
+      "provider": "Google DeepMind",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "Undisclosed (1M context)",
+      "summary": "Fast, cost-effective model ($1.50/$7.50 per 1M tokens) using 40%+ fewer output tokens than Hydrogen; strong on long-context and multi-step workflows.",
+      "evalLinks": [
+        {
+          "title": "Introducing Gemini Helium",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "title": "Gemini Helium Benchmarks Breakdown",
+          "source": "Emergent",
+          "url": "https://emergent.sh/learn/gemini-helium-benchmarks"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉",
+        "视频",
+        "语音"
+      ]
+    },
+    {
+      "id": "prime-intellect-intellect-4",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "name": "INTELLECT-4",
+      "provider": "Prime Intellect",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "284B MoE (13B active, 1M context)",
+      "summary": "Recursive language model post-trained from DeepSeek-V4-Flash-Base with a persistent Python kernel, context compaction, and subtask delegation.",
+      "evalLinks": [
+        {
+          "title": "INTELLECT-4 Model Card & Eval Table",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+        },
+        {
+          "title": "24 Standout AI Model Releases of December 2026",
+          "source": "Turing Post",
+          "url": "https://www.turingpost.com/p/models-of-december-2026"
+        }
+      ],
+      "modalities": [
+        "文本",
+        "代码"
+      ]
+    },
+    {
+      "id": "meta-muse-glimmer-1-5-30b",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "name": "Muse Glimmer 1.5 (30B)",
+      "provider": "Meta Superintelligence Labs",
+      "type": "open-weight",
+      "license": "Apache 2.0",
+      "params": "29.6B dense multimodal (incl. ~1.8B ViT-G/14, 1M+ context)",
+      "summary": "Dense multimodal causal model optimized for local consumer-hardware agentic coding (74.1% DeepSWE v1.1, INT4/NVFP4 QAD + DFlash-2 speculative decoding).",
+      "evalLinks": [
+        {
+          "title": "meta-models/Muse-Glimmer-1.5-30B Model Card",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "title": "Muse Glimmer 1.5 Benchmarks & Security Analysis",
+          "source": "NeuralTrust",
+          "url": "https://neuraltrust.ai/blog/muse-glimmer-1-5"
+        },
+        {
+          "title": "Muse Glimmer 1.5 30B on LiteRT-LM (24 GB RTX 4090)",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/litert-community/muse-glimmer-1p5-in-litertlm"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉",
+        "视频",
+        "代码"
+      ]
+    },
+    {
+      "id": "mistral-5-flash",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "name": "Mistral 5 Flash",
+      "provider": "Mistral AI",
+      "type": "open-weight",
+      "license": "Open Weights (restricted commercial)",
+      "params": "422B MoE (24B active, 1M context)",
+      "summary": "Preview open-weight coding and enterprise model ($0.21/$0.60 per 1M tokens) matching larger frontier open models at smaller active compute.",
+      "evalLinks": [
+        {
+          "title": "Mistral 5: Nano and Flash Announcement",
+          "source": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "title": "Mistral 5 Flash vs Nano Coding Eval",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/aimlapi/mistral-5-flash-vs-nano"
+        }
+      ],
+      "modalities": [
+        "文本",
+        "代码"
+      ]
+    },
+    {
+      "id": "mistral-5-nano",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "name": "Mistral 5 Nano",
+      "provider": "Mistral AI",
+      "type": "open-weight",
+      "license": "Open Weights (restricted commercial)",
+      "params": "95B MoE (7B active, 1M context)",
+      "summary": "Lightweight open-weight sibling to Flash ($0.105/$0.30 per 1M tokens) built for fast private deployment and coding workflows.",
+      "evalLinks": [
+        {
+          "title": "Mistral 5: Nano and Flash Announcement",
+          "source": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "title": "Mistral 5 Flash vs Nano Coding Eval",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/aimlapi/mistral-5-flash-vs-nano"
+        }
+      ],
+      "modalities": [
+        "文本",
+        "代码"
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "provider": "DeepSeek",
+      "type": "open-weight",
+      "license": "MIT",
+      "params": "MoE (8B/16B active prefill/decode)",
+      "summary": "Upgraded Flash checkpoint adding parallel tool calls, stronger long-horizon autonomous execution, computer use, and 3D modeling capabilities.",
+      "evalLinks": [
+        {
+          "title": "DeepSeek-V4.1-Flash-1214 Model Card",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 Release Notes",
+          "source": "DeepSeek Docs",
+          "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉",
+        "代码"
+      ]
+    },
+    {
+      "id": "openai-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "Undisclosed",
+      "summary": "Flagship multimodal model ($8/$40 per 1M tokens) adding direct audio/video perception, persistent reasoning (beta), and leading Terminal-Bench 4.1 performance (67.3%).",
+      "evalLinks": [
+        {
+          "title": "Introducing GPT-6.3 Astra",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "title": "GPT-6.3 Astra vs GPT-Ada Benchmarks",
+          "source": "AI Release Tracker",
+          "url": "https://aireleasetracker.com/compare/openai/gpt-6.3-astra/openai/gpt-ada"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉",
+        "视频",
+        "语音",
+        "代码"
+      ]
+    },
+    {
+      "id": "zyphra-zaya1-5-8b-diffusion",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "name": "ZAYA1.5-8B-Diffusion",
+      "provider": "Zyphra",
+      "type": "open-weight",
+      "license": "Apache 2.0",
+      "params": "8.8B MoE (1.3B active; +0.67B draft heads)",
+      "summary": "Self-speculative masked diffusion language model reaching ~1,200 decode tok/s on a single B200 and 61.1% on SWE-bench Verified.",
+      "evalLinks": [
+        {
+          "title": "ZAYA1.5-8B-Diffusion Model Card & Evals",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion"
+        }
+      ],
+      "modalities": [
+        "文本"
+      ]
+    },
+    {
+      "id": "meta-muse-ember-1-1",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "name": "Muse Ember 1.1",
+      "provider": "Meta",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "Undisclosed",
+      "summary": "Low-cost high-speed reasoning model ($0.07/$0.35 per 1M tokens, 284 tok/s) scoring 37 on the Artificial Analysis Intelligence Index at Max effort.",
+      "evalLinks": [
+        {
+          "title": "Muse Ember 1.1 Intelligence, Performance & Price",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/muse-ember-1-1"
+        }
+      ],
+      "modalities": [
+        "文本"
+      ]
+    },
+    {
+      "id": "alibaba-qwen4-35b-a3b",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "name": "Qwen4-35B-A3B",
+      "provider": "Alibaba",
+      "type": "open-weight",
+      "license": "Apache 2.0",
+      "params": "35B MoE (A3B, 1M context)",
+      "summary": "Multimodal mixture-of-experts model with offloadable per-layer n-gram memory designed for flexible on-device and server deployment.",
+      "evalLinks": [
+        {
+          "title": "Qwen4-35B-A3B Model Card",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "title": "Welcome Qwen 4: Cutting-Edge Intelligence On-Device",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qwen4"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉"
+      ]
+    },
+    {
+      "id": "google-medgemma-2",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "name": "MedGemma 2",
+      "provider": "Google",
+      "type": "open-weight",
+      "license": "HAI-DEF Terms",
+      "params": "26B MoE & E4B",
+      "summary": "Open medical AI model family built for edge and cloud health applications with Google AI Edge / LiteRT support.",
+      "evalLinks": [
+        {
+          "title": "Bringing Health AI to the Edge with MedGemma 2",
+          "source": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/"
+        },
+        {
+          "title": "24 Standout AI Model Releases of December 2026",
+          "source": "Turing Post",
+          "url": "https://www.turingpost.com/p/models-of-december-2026"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉"
+      ]
+    },
+    {
+      "id": "minimax-m4",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "name": "MiniMax M4",
+      "provider": "MiniMax",
+      "type": "proprietary",
+      "license": "Hosted (weights planned)",
+      "params": "2.74T MoE (66B active, 1M context)",
+      "summary": "Natively multimodal flagship using MiniMax Sparse Attention 2 (MSA2) with always-on reasoning for long-context agentic tasks.",
+      "evalLinks": [
+        {
+          "title": "MiniMax-M4 Intelligence, Speed & Pricing",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/minimax-m4"
+        },
+        {
+          "title": "MiniMax M4 DataAnalyticsBench Results",
+          "source": "Plotly Blog",
+          "url": "https://plotly.com/blog/minimax-m4-plotly-data-analytics-bench/"
+        }
+      ],
+      "modalities": [
+        "多模态",
+        "文本",
+        "视觉",
+        "代码"
+      ]
+    },
+    {
+      "id": "amazon-ergo",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "name": "Amazon Ergo",
+      "provider": "Amazon FMR (AWS)",
+      "type": "open-weight",
+      "license": "Amazon Ergo Open-Weights License",
+      "params": "1.1T MoE (55B active, 1M context)",
+      "summary": "Amazon's frontier open-weights coding and agentic reasoning model (74.2% DeepSWE pass@1, 46.2% Terminal-Bench 4.0) running 400+ tok/s on Bedrock.",
+      "evalLinks": [
+        {
+          "title": "Amazon-FMR/Ergo Model Card & Benchmarks",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo"
+        },
+        {
+          "title": "Introducing Amazon Ergo",
+          "source": "About Amazon",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        }
+      ],
+      "modalities": [
+        "文本",
+        "代码"
+      ]
+    },
+    {
+      "id": "google-cellgemma",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "name": "CellGemma",
+      "provider": "Google DeepMind",
+      "type": "open-weight",
+      "license": "Apache 2.0",
+      "params": "E4B (Gemma 4 E4B base)",
+      "summary": "Lightweight open biology foundation model predicting cellular responses to biological and chemical perturbations.",
+      "evalLinks": [
+        {
+          "title": "google/cellgemma-e4b Model Card",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/google/cellgemma-e4b"
+        },
+        {
+          "title": "CellGemma Open Model Documentation",
+          "source": "Google Cloud Docs",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/open-models/cellgemma?hl=zh-cn"
+        }
+      ],
+      "modalities": [
+        "文本"
+      ]
+    },
+    {
+      "id": "ai2-dr-tulu-2",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "name": "DR Tulu 2",
+      "provider": "Allen Institute for AI (Ai2)",
+      "type": "open-weight",
+      "license": "Open Source",
+      "params": "4B",
+      "summary": "Open deep-research agent trained in scaled simulated search environments for multi-step web research.",
+      "evalLinks": [
+        {
+          "title": "DR Tulu 2 Technical Paper (arXiv 2612.02821)",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.02821"
+        },
+        {
+          "title": "24 Standout AI Model Releases of December 2026",
+          "source": "Turing Post",
+          "url": "https://www.turingpost.com/p/models-of-december-2026"
+        }
+      ],
+      "modalities": [
+        "文本"
+      ]
+    }
+  ]
+}
