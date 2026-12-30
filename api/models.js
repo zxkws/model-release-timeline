@@ -10,7 +10,7 @@ const OFFICIAL_HF_ORGS = [
 ];
 
 const OFFICIAL_HF_ORGS_LOWER = new Set(OFFICIAL_HF_ORGS.map((o) => o.toLowerCase()));
-const HF_PIPELINES = ["text-generation", "image-text-to-text", "any-to-any", "audio-text-to-text"];
+const HF_PIPELINES = ["text-generation", "image-text-to-text", "any-to-any", "audio-text-to-text", "text-to-image", "image-to-image"];
 const NOISE_PATTERNS = ["gguf", "awq", "gptq", "exl2", "abliterated", "uncensored", "bnb-4bit", "mlx-community"];
 
 function toIsoDate(d) {
@@ -304,6 +304,7 @@ function parseRssOrAtom(xml, sourceLabel, kind = "Article") {
 async function crawlBlogs() {
   const feeds = [
     { url: "https://www.freedidi.com/feed", label: "Freedidi", kind: "Bench" },
+    { url: "https://www.ithome.com/rss/", label: "IT之家", kind: "Article" },
     { url: "https://huggingface.co/blog/feed.xml", label: "HF Blog", kind: "Article" },
     { url: "https://simonwillison.net/atom/everything/", label: "Simon Willison", kind: "Article" },
   ];
