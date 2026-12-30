@@ -1,6 +1,172 @@
 {
   "models": [
     {
+      "id": "md-opencode-crux-alpha-free",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "name": "Crux-Alpha Free",
+      "provider": "OpenCode",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "md-nano-gpt-openuncensored-deepseek-rsi",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "name": "DeepSeek-RSI",
+      "provider": "NanoGPT",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "md-nano-gpt-openuncensored-inkling-2-mini-uncensored",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "name": "Inkling 2 Mini Uncensored (non-TEE)",
+      "provider": "NanoGPT",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "262K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "md-nano-gpt-openuncensored-inkling-2-small-uncensored",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "name": "Inkling 2 Small Uncensored",
+      "provider": "NanoGPT",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "262K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "hf-inclusionAI-LLaDA3-0-Air-Preview",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T08:16:34.000Z",
+      "name": "LLaDA3.0-Air-Preview",
+      "provider": "inclusionAI",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "image-text-to-text",
+      "modalities": [
+        "多模态",
+        "视觉",
+        "文本"
+      ],
+      "sourceTag": "Hugging Face Live",
+      "evalLinks": [
+        {
+          "title": "inclusionAI/LLaDA3.0-Air-Preview Model Card",
+          "source": "Hugging Face",
+          "kind": "Card",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+        }
+      ]
+    },
+    {
+      "id": "md-nano-gpt-openuncensored-muse-glimmer-1-5-30b-uncensored",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "name": "Muse Glimmer 1.5 30B Uncensored",
+      "provider": "NanoGPT",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "262K context",
+      "modalities": [
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "md-nano-gpt-nipux-blitz-1",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "name": "Nipux Blitz-1",
+      "provider": "NanoGPT",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "262K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
       "id": "alibaba-qwen-image-3-5",
       "date": "2026-12-30",
       "publishedAt": "2026-12-30T00:00:00Z",
@@ -45,6 +211,52 @@
           "source": "IT之家",
           "kind": "Article",
           "url": "https://www.ithome.com/1/049/815.htm"
+        }
+      ]
+    },
+    {
+      "id": "md-nano-gpt-hauhaucs-qwen3-6-35b-a3b-uncensored-hauhaucs-aggressive",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "name": "Qwen3.6 35B A3B Uncensored (Aggressive)",
+      "provider": "NanoGPT",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "33K context",
+      "modalities": [
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "hf-inclusionAI-Uni-Merge-Qwen3-5-9B-Embodied-9in1",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T06:45:55.000Z",
+      "name": "Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+      "provider": "inclusionAI",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "image-text-to-text",
+      "modalities": [
+        "多模态",
+        "视觉",
+        "文本"
+      ],
+      "sourceTag": "Hugging Face Live",
+      "evalLinks": [
+        {
+          "title": "inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1 Model Card",
+          "source": "Hugging Face",
+          "kind": "Card",
+          "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1"
         }
       ]
     },
@@ -352,6 +564,28 @@
           "source": "Hugging Face",
           "kind": "Card",
           "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant"
+        }
+      ]
+    },
+    {
+      "id": "hf-microsoft-MoGe-4D",
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T14:21:15.000Z",
+      "name": "MoGe-4D",
+      "provider": "microsoft",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "depth-estimation",
+      "modalities": [
+        "文本"
+      ],
+      "sourceTag": "Hugging Face Live",
+      "evalLinks": [
+        {
+          "title": "microsoft/MoGe-4D Model Card",
+          "source": "Hugging Face",
+          "kind": "Card",
+          "url": "https://huggingface.co/microsoft/MoGe-4D"
         }
       ]
     },
@@ -2078,6 +2312,30 @@
       ]
     },
     {
+      "id": "md-llmgateway-providers-morph-deepseek-v4-1-flash-abliterated-latest",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "name": "DeepSeek V4.1 Flash Abliterated Latest (morph)",
+      "provider": "LLM Gateway",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
       "id": "md-nano-gpt-perplexity-hydra-1-flash",
       "date": "2026-12-17",
       "publishedAt": "2026-12-17T00:00:00Z",
@@ -2272,6 +2530,30 @@
           "source": "Hugging Face",
           "kind": "Card",
           "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8"
+        }
+      ]
+    },
+    {
+      "id": "md-fireworks-ai-accounts-fireworks-models-ultramarine-1p5-flash",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "name": "Ultramarine 1.5 Flash",
+      "provider": "Fireworks AI",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
         }
       ]
     },
@@ -8961,6 +9243,12 @@
           "source": "models.dev",
           "kind": "Card",
           "url": "https://models.dev/"
+        },
+        {
+          "title": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2",
+          "source": "X",
+          "kind": "X",
+          "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546"
         }
       ]
     },
@@ -11091,7 +11379,8 @@
       "modalities": [
         "视觉",
         "多模态",
-        "文本"
+        "文本",
+        "视频"
       ],
       "sourceTag": "models.dev Live",
       "evalLinks": [
