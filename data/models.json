@@ -1,6 +1,31 @@
 {
   "models": [
     {
+      "id": "md-nano-gpt-bytedance-doubao-seed-2-1-pro",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "name": "Doubao Seed 2.1 Pro",
+      "provider": "NanoGPT",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "256K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "视频",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
       "id": "md-nano-gpt-qwen-qwen4-35b-a3b-fp8-abliterated",
       "date": "2026-12-31",
       "publishedAt": "2026-12-31T00:00:00Z",
@@ -117,6 +142,30 @@
           "source": "models.dev",
           "kind": "Card",
           "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "hf-inclusionAI-Ling-3-3-flash-mxfp4",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T03:32:02.000Z",
+      "name": "Ling-3.3-flash-mxfp4",
+      "provider": "inclusionAI",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "image-text-to-text",
+      "modalities": [
+        "多模态",
+        "视觉",
+        "文本"
+      ],
+      "sourceTag": "Hugging Face Live",
+      "evalLinks": [
+        {
+          "title": "inclusionAI/Ling-3.3-flash-mxfp4 Model Card",
+          "source": "Hugging Face",
+          "kind": "Card",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash-mxfp4"
         }
       ]
     },
@@ -1243,6 +1292,12 @@
           "source": "models.dev",
           "kind": "Card",
           "url": "https://models.dev/"
+        },
+        {
+          "title": "GLM 5.4 (TEE) on OpenRouter",
+          "source": "OpenRouter",
+          "kind": "Card",
+          "url": "https://openrouter.ai/z-ai/glm-5.4:tee"
         }
       ]
     },
@@ -1427,6 +1482,54 @@
           "kind": "Bench",
           "url": "https://artificialanalysis.ai/leaderboards/models"
         },
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "md-fireworks-ai-accounts-fireworks-routers-kimi-k3p2-flash-flex",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "name": "Kimi K3.2 Flash Flex",
+      "provider": "Fireworks AI",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "md-fireworks-ai-accounts-fireworks-routers-kimi-k3p2-flash-spot",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "name": "Kimi K3.2 Flash Spot",
+      "provider": "Fireworks AI",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
         {
           "title": "models.dev Model Catalog",
           "source": "models.dev",
@@ -5698,6 +5801,31 @@
       ]
     },
     {
+      "id": "md-coralbricks-qwen4-35b-a3b-value",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "name": "Qwen4 35B-A3B Value",
+      "provider": "CoralBricks",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "视频",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
       "id": "alibaba-qwen4-35b-a3b",
       "date": "2026-12-04",
       "publishedAt": "2026-12-04T00:00:00Z",
@@ -7487,6 +7615,28 @@
       ]
     },
     {
+      "id": "md-cortecs-bienenelfe-1-1",
+      "date": "2026-11-23",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "name": "Bienenelfe 1.1",
+      "provider": "Cortecs",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "262K context",
+      "modalities": [
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
       "id": "hf-Amazon-FMR-Ergo",
       "date": "2026-11-23",
       "publishedAt": "2026-11-23T19:59:25.000Z",
@@ -7520,7 +7670,9 @@
       "params": "262K context",
       "modalities": [
         "文本",
-        "代码"
+        "代码",
+        "视觉",
+        "多模态"
       ],
       "sourceTag": "models.dev Live",
       "evalLinks": [
@@ -11558,6 +11710,30 @@
       "publishedAt": "2026-10-23T00:00:00Z",
       "name": "GLM-5.3 Flash Abliterated",
       "provider": "Unrestricted",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "md-fireworks-ai-accounts-fireworks-routers-kimi-k3p1-pro-flex",
+      "date": "2026-10-23",
+      "publishedAt": "2026-10-23T00:00:00Z",
+      "name": "Kimi K3.1 Pro Flex",
+      "provider": "Fireworks AI",
       "type": "open-weight",
       "license": "Open Weights",
       "params": "1049K context",
