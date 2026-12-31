@@ -1,6 +1,30 @@
 {
   "models": [
     {
+      "id": "md-nano-gpt-qwen-qwen4-35b-a3b-fp8-abliterated",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "name": "Qwen4 35B A3B FP8 Abliterated",
+      "provider": "NanoGPT",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
       "id": "md-opencode-crux-alpha-free",
       "date": "2026-12-30",
       "publishedAt": "2026-12-30T00:00:00Z",
@@ -1698,6 +1722,12 @@
           "title": "GPT-6.3 Astra vs GPT-Ada Benchmarks",
           "source": "AI Release Tracker",
           "url": "https://aireleasetracker.com/compare/openai/gpt-6.3-astra/openai/gpt-ada"
+        },
+        {
+          "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+          "source": "IT之家",
+          "kind": "Article",
+          "url": "https://www.ithome.com/1/050/524.htm"
         }
       ]
     },
@@ -6485,7 +6515,9 @@
       "params": "text-generation",
       "modalities": [
         "文本",
-        "代码"
+        "代码",
+        "多模态",
+        "视觉"
       ],
       "sourceTag": "Hugging Face Live",
       "evalLinks": [
@@ -6508,7 +6540,9 @@
       "params": "text-generation",
       "modalities": [
         "文本",
-        "代码"
+        "代码",
+        "多模态",
+        "视觉"
       ],
       "sourceTag": "Hugging Face Live",
       "evalLinks": [
