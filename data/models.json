@@ -50,6 +50,30 @@
       ]
     },
     {
+      "id": "hf-inclusionAI-Uni-Merge-Qwen3-8-27B-General-10in1",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T14:14:13.000Z",
+      "name": "Uni-Merge-Qwen3.8-27B-General-10in1",
+      "provider": "inclusionAI",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "image-text-to-text",
+      "modalities": [
+        "多模态",
+        "视觉",
+        "文本"
+      ],
+      "sourceTag": "Hugging Face Live",
+      "evalLinks": [
+        {
+          "title": "inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1 Model Card",
+          "source": "Hugging Face",
+          "kind": "Card",
+          "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1"
+        }
+      ]
+    },
+    {
       "id": "md-opencode-crux-alpha-free",
       "date": "2026-12-30",
       "publishedAt": "2026-12-30T00:00:00Z",
@@ -5788,6 +5812,82 @@
       "modalities": [
         "视觉",
         "多模态",
+        "文本",
+        "视频"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "md-coralbricks-qwen4-35b-a3b-abliterated-fast",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "name": "Qwen4 35B-A3B Abliterated Fast",
+      "provider": "CoralBricks",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "视频",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "md-coralbricks-qwen4-35b-a3b-abliterated-value",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "name": "Qwen4 35B-A3B Abliterated Value",
+      "provider": "CoralBricks",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "视频",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "md-coralbricks-qwen4-35b-a3b-fast",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "name": "Qwen4 35B-A3B Fast",
+      "provider": "CoralBricks",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "视频",
         "文本"
       ],
       "sourceTag": "models.dev Live",
@@ -7762,11 +7862,61 @@
       ]
     },
     {
+      "id": "md-coralbricks-glm-5-4-abliterated-value",
+      "date": "2026-11-23",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "name": "GLM-5.4 Abliterated Value",
+      "provider": "CoralBricks",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本",
+        "代码"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
       "id": "md-fireworks-ai-accounts-fireworks-routers-glm-5p4-spot",
       "date": "2026-11-23",
       "publishedAt": "2026-11-23T00:00:00Z",
       "name": "GLM-5.4 Spot",
       "provider": "Fireworks AI",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "1049K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本",
+        "代码"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
+      "id": "md-coralbricks-glm-5-4-value",
+      "date": "2026-11-23",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "name": "GLM-5.4 Value",
+      "provider": "CoralBricks",
       "type": "open-weight",
       "license": "Open Weights",
       "params": "1049K context",
@@ -15009,50 +15159,6 @@
           "source": "Hugging Face",
           "kind": "Card",
           "url": "https://huggingface.co/PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-SFT"
-        }
-      ]
-    },
-    {
-      "id": "md-hetzner-Aleph-Alpha-Bienenelfe-1",
-      "date": "2026-10-03",
-      "publishedAt": "2026-10-03T00:00:00Z",
-      "name": "Bienenelfe 1",
-      "provider": "Hetzner",
-      "type": "open-weight",
-      "license": "Open Weights",
-      "params": "262K context",
-      "modalities": [
-        "文本"
-      ],
-      "sourceTag": "models.dev Live",
-      "evalLinks": [
-        {
-          "title": "models.dev Model Catalog",
-          "source": "models.dev",
-          "kind": "Card",
-          "url": "https://models.dev/"
-        }
-      ]
-    },
-    {
-      "id": "md-hetzner-Aleph-Alpha-Kolibri-1",
-      "date": "2026-10-03",
-      "publishedAt": "2026-10-03T00:00:00Z",
-      "name": "Kolibri 1",
-      "provider": "Hetzner",
-      "type": "open-weight",
-      "license": "Open Weights",
-      "params": "262K context",
-      "modalities": [
-        "文本"
-      ],
-      "sourceTag": "models.dev Live",
-      "evalLinks": [
-        {
-          "title": "models.dev Model Catalog",
-          "source": "models.dev",
-          "kind": "Card",
-          "url": "https://models.dev/"
         }
       ]
     }
