@@ -1,6 +1,40 @@
 {
   "models": [
     {
+      "id": "md-openrouter-river-river-1-base",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "name": "River-1 Base",
+      "provider": "OpenRouter",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "1049K context",
+      "modalities": [
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        },
+        {
+          "title": "River-1 Base on OpenRouter",
+          "source": "OpenRouter",
+          "kind": "Card",
+          "url": "https://openrouter.ai/river/river-1-base"
+        },
+        {
+          "title": "Artificial Analysis Leaderboard",
+          "source": "Artificial Analysis",
+          "kind": "Bench",
+          "url": "https://artificialanalysis.ai/leaderboards/models"
+        }
+      ]
+    },
+    {
       "id": "md-nano-gpt-bytedance-doubao-seed-2-1-pro",
       "date": "2026-12-31",
       "publishedAt": "2026-12-31T00:00:00Z",
@@ -2626,6 +2660,12 @@
           "source": "models.dev",
           "kind": "Card",
           "url": "https://models.dev/"
+        },
+        {
+          "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+          "source": "HF Papers",
+          "kind": "Paper",
+          "url": "https://huggingface.co/papers/2612.48539"
         }
       ]
     },
