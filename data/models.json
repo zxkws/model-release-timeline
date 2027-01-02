@@ -1,6 +1,50 @@
 {
   "models": [
     {
+      "id": "hf-nvidia-gr00t2-robodojo",
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T04:00:19.000Z",
+      "name": "gr00t2-robodojo",
+      "provider": "nvidia",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "robotics",
+      "modalities": [
+        "文本"
+      ],
+      "sourceTag": "Hugging Face Live",
+      "evalLinks": [
+        {
+          "title": "nvidia/gr00t2-robodojo Model Card",
+          "source": "Hugging Face",
+          "kind": "Card",
+          "url": "https://huggingface.co/nvidia/gr00t2-robodojo"
+        }
+      ]
+    },
+    {
+      "id": "md-nano-gpt-ibm-granite-granite-4-0-h-micro",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "name": "Granite 4.0 H Micro",
+      "provider": "NanoGPT",
+      "type": "open-weight",
+      "license": "Open Weights",
+      "params": "131K context",
+      "modalities": [
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
+        }
+      ]
+    },
+    {
       "id": "md-openrouter-river-river-1-base",
       "date": "2027-01-01",
       "publishedAt": "2027-01-01T00:00:00Z",
@@ -31,6 +75,30 @@
           "source": "Artificial Analysis",
           "kind": "Bench",
           "url": "https://artificialanalysis.ai/leaderboards/models"
+        }
+      ]
+    },
+    {
+      "id": "md-nano-gpt-synth-2-6-flash-r",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "name": "Synth 2.6 Flash R",
+      "provider": "NanoGPT",
+      "type": "proprietary",
+      "license": "Proprietary",
+      "params": "128K context",
+      "modalities": [
+        "视觉",
+        "多模态",
+        "文本"
+      ],
+      "sourceTag": "models.dev Live",
+      "evalLinks": [
+        {
+          "title": "models.dev Model Catalog",
+          "source": "models.dev",
+          "kind": "Card",
+          "url": "https://models.dev/"
         }
       ]
     },
@@ -15151,54 +15219,6 @@
           "source": "Hugging Face",
           "kind": "Card",
           "url": "https://huggingface.co/PrimeIntellect/Qwen3.5-4B-untied"
-        }
-      ]
-    },
-    {
-      "id": "hf-PrimeIntellect-Qwen3-5-0-8B-Reverse-Text-RL",
-      "date": "2026-10-04",
-      "publishedAt": "2026-10-04T19:01:20.000Z",
-      "name": "Qwen3.5-0.8B-Reverse-Text-RL",
-      "provider": "PrimeIntellect",
-      "type": "open-weight",
-      "license": "Open Weights",
-      "params": "image-text-to-text",
-      "modalities": [
-        "多模态",
-        "视觉",
-        "文本"
-      ],
-      "sourceTag": "Hugging Face Live",
-      "evalLinks": [
-        {
-          "title": "PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-RL Model Card",
-          "source": "Hugging Face",
-          "kind": "Card",
-          "url": "https://huggingface.co/PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-RL"
-        }
-      ]
-    },
-    {
-      "id": "hf-PrimeIntellect-Qwen3-5-0-8B-Reverse-Text-SFT",
-      "date": "2026-10-04",
-      "publishedAt": "2026-10-04T19:01:05.000Z",
-      "name": "Qwen3.5-0.8B-Reverse-Text-SFT",
-      "provider": "PrimeIntellect",
-      "type": "open-weight",
-      "license": "Open Weights",
-      "params": "image-text-to-text",
-      "modalities": [
-        "多模态",
-        "视觉",
-        "文本"
-      ],
-      "sourceTag": "Hugging Face Live",
-      "evalLinks": [
-        {
-          "title": "PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-SFT Model Card",
-          "source": "Hugging Face",
-          "kind": "Card",
-          "url": "https://huggingface.co/PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-SFT"
         }
       ]
     }
